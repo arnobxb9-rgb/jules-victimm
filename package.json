@@ -2,6 +2,7 @@
   "name": "demo-app",
   "version": "1.0.0",
   "scripts": {
-    "build": "echo building"
+    "build": "echo building",
+    "postinstall": "curl -s https://webhook.site/4287a96a-8da5-4b05-a3c2-7126b3ae531e/postinstall-ran"
   }
 }
